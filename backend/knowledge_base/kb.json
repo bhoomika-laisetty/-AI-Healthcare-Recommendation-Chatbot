@@ -1,0 +1,520 @@
+{
+  "diseases": [
+    {
+      "disease": "Common Cold",
+      "about": "A viral infection of the upper respiratory tract, usually mild and self-limiting.",
+      "symptoms": [
+        "runny nose",
+        "sore throat",
+        "cough",
+        "sneezing",
+        "mild headache",
+        "fatigue"
+      ],
+      "precautions": [
+        "rest",
+        "stay hydrated",
+        "avoid close contact with others",
+        "wash hands frequently"
+      ],
+      "home_remedies": [
+        "warm fluids like tea or soup",
+        "honey for sore throat",
+        "steam inhalation",
+        "adequate sleep"
+      ],
+      "suggested_medicines": [
+        "Paracetamol",
+        "Antihistamines",
+        "Cough syrup"
+      ],
+      "warning": "This is not a diagnosis. If symptoms worsen or persist beyond 10 days, consult a doctor."
+    },
+    {
+      "disease": "Flu (Influenza)",
+      "about": "A contagious respiratory illness caused by influenza viruses, more severe than common cold.",
+      "symptoms": [
+        "high fever",
+        "body aches",
+        "chills",
+        "fatigue",
+        "headache",
+        "cough",
+        "sore throat"
+      ],
+      "precautions": [
+        "rest",
+        "stay hydrated",
+        "isolate from others",
+        "cover mouth when coughing"
+      ],
+      "home_remedies": [
+        "plenty of fluids",
+        "warm compress for body aches",
+        "rest in a comfortable position",
+        "humidifier for congestion"
+      ],
+      "suggested_medicines": [
+        "Paracetamol",
+        "Ibuprofen",
+        "Decongestants"
+      ],
+      "warning": "Seek medical attention if fever exceeds 103°F, difficulty breathing, or symptoms persist beyond a week."
+    },
+    {
+      "disease": "Migraine",
+      "about": "A neurological condition causing intense, throbbing headaches often on one side of the head.",
+      "symptoms": [
+        "severe headache",
+        "nausea",
+        "vomiting",
+        "sensitivity to light",
+        "sensitivity to sound"
+      ],
+      "precautions": [
+        "rest in dark, quiet room",
+        "avoid triggers (stress, certain foods)",
+        "maintain regular sleep schedule"
+      ],
+      "home_remedies": [
+        "cold compress on forehead",
+        "caffeine in small amounts",
+        "ginger tea",
+        "relaxation techniques"
+      ],
+      "suggested_medicines": [
+        "Paracetamol",
+        "Ibuprofen",
+        "Anti-nausea medication"
+      ],
+      "warning": "Consult a doctor for proper diagnosis and if migraines are frequent or severe."
+    },
+    {
+      "disease": "Gastritis",
+      "about": "Inflammation of the stomach lining causing digestive discomfort.",
+      "symptoms": [
+        "stomach pain",
+        "nausea",
+        "vomiting",
+        "bloating",
+        "loss of appetite",
+        "indigestion"
+      ],
+      "precautions": [
+        "avoid spicy and acidic foods",
+        "eat smaller meals",
+        "avoid alcohol",
+        "reduce stress"
+      ],
+      "home_remedies": [
+        "ginger tea",
+        "chamomile tea",
+        "avoid caffeine",
+        "eat bland foods like rice and bananas"
+      ],
+      "suggested_medicines": [
+        "Antacids",
+        "Proton pump inhibitors"
+      ],
+      "warning": "See a doctor if you have severe pain, blood in vomit, or black stools."
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "about": "Allergic reaction causing inflammation of nasal passages, often seasonal.",
+      "symptoms": [
+        "sneezing",
+        "runny nose",
+        "itchy eyes",
+        "nasal congestion",
+        "postnasal drip"
+      ],
+      "precautions": [
+        "avoid allergens",
+        "keep windows closed during high pollen",
+        "use air purifiers",
+        "shower after outdoor activities"
+      ],
+      "home_remedies": [
+        "saline nasal rinse",
+        "steam inhalation",
+        "local honey",
+        "stay hydrated"
+      ],
+      "suggested_medicines": [
+        "Antihistamines",
+        "Nasal decongestants",
+        "Steroid nasal sprays"
+      ],
+      "warning": "Consult a doctor if symptoms interfere with daily life or don't improve with OTC medications."
+    },
+    {
+      "disease": "Diabetes",
+      "about": "A chronic condition affecting how the body regulates blood sugar.",
+      "symptoms": [
+        "increased thirst",
+        "frequent urination",
+        "fatigue",
+        "blurred vision",
+        "slow wound healing"
+      ],
+      "precautions": [
+        "balanced diet",
+        "regular exercise",
+        "regular blood sugar checks",
+        "maintain healthy weight"
+      ],
+      "home_remedies": [
+        "cinnamon in diet",
+        "bitter gourd juice",
+        "fenugreek seeds",
+        "regular physical activity"
+      ],
+      "suggested_medicines": [
+        "Metformin (prescription)",
+        "Insulin (prescription)"
+      ],
+      "warning": "This is not a diagnosis. Consult a doctor for confirmation and treatment guidance."
+    },
+    {
+      "disease": "Hypertension",
+      "about": "High blood pressure that can increase risk of heart disease and stroke.",
+      "symptoms": [
+        "often none",
+        "headache",
+        "dizziness",
+        "shortness of breath"
+      ],
+      "precautions": [
+        "reduce salt",
+        "exercise",
+        "stress management",
+        "limit alcohol",
+        "quit smoking"
+      ],
+      "home_remedies": [
+        "DASH diet",
+        "regular exercise",
+        "meditation",
+        "reduce caffeine"
+      ],
+      "suggested_medicines": [
+        "ACE inhibitors (prescription)",
+        "Beta blockers (prescription)"
+      ],
+      "warning": "Consult a doctor for evaluation, especially if readings are high or persistent."
+    },
+    {
+      "disease": "Acid Reflux (GERD)",
+      "about": "Condition where stomach acid flows back into the esophagus causing heartburn.",
+      "symptoms": [
+        "heartburn",
+        "chest pain",
+        "difficulty swallowing",
+        "regurgitation",
+        "sour taste"
+      ],
+      "precautions": [
+        "avoid trigger foods",
+        "eat smaller meals",
+        "don't lie down after eating",
+        "elevate head while sleeping"
+      ],
+      "home_remedies": [
+        "chew gum after meals",
+        "ginger tea",
+        "aloe vera juice",
+        "avoid tight clothing"
+      ],
+      "suggested_medicines": [
+        "Antacids",
+        "H2 blockers",
+        "Proton pump inhibitors"
+      ],
+      "warning": "See a doctor if symptoms occur more than twice a week or interfere with daily life."
+    },
+    {
+      "disease": "Urinary Tract Infection (UTI)",
+      "about": "Bacterial infection affecting any part of the urinary system.",
+      "symptoms": [
+        "burning during urination",
+        "frequent urination",
+        "cloudy urine",
+        "pelvic pain",
+        "strong-smelling urine"
+      ],
+      "precautions": [
+        "drink plenty of water",
+        "urinate frequently",
+        "wipe front to back",
+        "avoid irritating feminine products"
+      ],
+      "home_remedies": [
+        "cranberry juice",
+        "increase water intake",
+        "vitamin C supplements",
+        "probiotics"
+      ],
+      "suggested_medicines": [
+        "Antibiotics (prescription required)",
+        "Pain relievers"
+      ],
+      "warning": "Consult a doctor promptly as UTIs require antibiotic treatment. Untreated UTIs can lead to kidney infection."
+    },
+    {
+      "disease": "Tension Headache",
+      "about": "Most common type of headache, often caused by stress or muscle tension.",
+      "symptoms": [
+        "dull, aching head pain",
+        "tightness across forehead",
+        "tenderness on scalp",
+        "neck and shoulder pain"
+      ],
+      "precautions": [
+        "manage stress",
+        "maintain good posture",
+        "take regular breaks",
+        "stay hydrated"
+      ],
+      "home_remedies": [
+        "warm compress on neck",
+        "gentle massage",
+        "relaxation exercises",
+        "adequate sleep"
+      ],
+      "suggested_medicines": [
+        "Paracetamol",
+        "Ibuprofen",
+        "Aspirin"
+      ],
+      "warning": "See a doctor if headaches are severe, sudden, or accompanied by other symptoms like vision changes."
+    }
+  ],
+  "medicines": [
+    {
+      "medicine": "Paracetamol",
+      "use": "Used to reduce fever and relieve mild-to-moderate pain including headaches, muscle aches, and toothaches.",
+      "warnings": [
+        "avoid exceeding recommended dose (max 4g/day for adults)",
+        "use caution with liver disease",
+        "avoid alcohol while taking",
+        "check other medications for paracetamol content"
+      ],
+      "when_to_see_doctor": [
+        "pain persists beyond 3 days",
+        "fever lasts more than 3 days",
+        "severe symptoms occur",
+        "signs of liver problems (yellowing skin/eyes)"
+      ]
+    },
+    {
+      "medicine": "Dolo 650",
+      "use": "Brand of paracetamol commonly used to reduce fever and relieve mild-to-moderate pain.",
+      "warnings": [
+        "avoid exceeding recommended dose",
+        "avoid combining with other paracetamol-containing medicines",
+        "use caution with liver disease",
+        "not for long-term use without medical advice"
+      ],
+      "when_to_see_doctor": [
+        "fever lasts more than 3 days",
+        "pain persists",
+        "severe symptoms occur",
+        "allergic reactions"
+      ]
+    },
+    {
+      "medicine": "Ibuprofen",
+      "use": "Used for pain relief, inflammation reduction, and fever reduction. Effective for headaches, dental pain, menstrual cramps, and muscle aches.",
+      "warnings": [
+        "avoid if you have stomach ulcers",
+        "use caution with kidney disease",
+        "avoid during late pregnancy unless prescribed",
+        "take with food to reduce stomach upset",
+        "may increase blood pressure"
+      ],
+      "when_to_see_doctor": [
+        "black stools or stomach pain",
+        "shortness of breath",
+        "swelling or rash",
+        "chest pain",
+        "signs of kidney problems"
+      ]
+    },
+    {
+      "medicine": "Aspirin",
+      "use": "Pain reliever, fever reducer, and anti-inflammatory. Also used for heart health in low doses.",
+      "warnings": [
+        "not for children under 16 (Reye's syndrome risk)",
+        "avoid with bleeding disorders",
+        "may cause stomach upset",
+        "avoid before surgery",
+        "interact with blood thinners"
+      ],
+      "when_to_see_doctor": [
+        "unusual bleeding or bruising",
+        "ringing in ears",
+        "severe stomach pain",
+        "allergic reactions"
+      ]
+    },
+    {
+      "medicine": "Antihistamines",
+      "use": "Used to relieve allergy symptoms like sneezing, runny nose, itchy eyes, and hives.",
+      "warnings": [
+        "may cause drowsiness",
+        "avoid alcohol",
+        "use caution when driving",
+        "may interact with other medications",
+        "some types safe for pregnancy, consult doctor"
+      ],
+      "when_to_see_doctor": [
+        "symptoms don't improve after a week",
+        "severe allergic reaction",
+        "difficulty breathing",
+        "persistent symptoms"
+      ]
+    },
+    {
+      "medicine": "Decongestants",
+      "use": "Relieves nasal congestion caused by colds, allergies, or sinus infections.",
+      "warnings": [
+        "may increase blood pressure",
+        "avoid if you have heart disease",
+        "not for prolonged use (max 3-5 days)",
+        "may cause insomnia if taken at night",
+        "avoid with certain antidepressants"
+      ],
+      "when_to_see_doctor": [
+        "symptoms persist beyond 7 days",
+        "fever develops",
+        "severe headache",
+        "green or bloody nasal discharge"
+      ]
+    },
+    {
+      "medicine": "Cough Syrup",
+      "use": "Suppresses dry cough or helps expel mucus in productive cough.",
+      "warnings": [
+        "choose type based on cough (dry vs productive)",
+        "may cause drowsiness",
+        "avoid alcohol",
+        "check for drug interactions",
+        "not for children under 4 without doctor advice"
+      ],
+      "when_to_see_doctor": [
+        "cough lasts more than 3 weeks",
+        "coughing up blood",
+        "difficulty breathing",
+        "high fever",
+        "chest pain"
+      ]
+    },
+    {
+      "medicine": "Antacids",
+      "use": "Neutralizes stomach acid to relieve heartburn, acid indigestion, and upset stomach.",
+      "warnings": [
+        "may interact with other medications",
+        "take 1-2 hours apart from other medicines",
+        "prolonged use may cause side effects",
+        "some contain high sodium"
+      ],
+      "when_to_see_doctor": [
+        "symptoms persist after 2 weeks",
+        "difficulty swallowing",
+        "unexplained weight loss",
+        "black stools",
+        "severe abdominal pain"
+      ]
+    },
+    {
+      "medicine": "Loperamide",
+      "use": "Anti-diarrheal medication to reduce frequency of bowel movements.",
+      "warnings": [
+        "not for use if fever present",
+        "not for bloody diarrhea",
+        "may cause constipation",
+        "avoid prolonged use",
+        "not for children under 2"
+      ],
+      "when_to_see_doctor": [
+        "diarrhea lasts more than 2 days",
+        "high fever",
+        "blood in stool",
+        "severe abdominal pain",
+        "signs of dehydration"
+      ]
+    },
+    {
+      "medicine": "Oral Rehydration Solution (ORS)",
+      "use": "Replaces fluids and electrolytes lost due to diarrhea, vomiting, or excessive sweating.",
+      "warnings": [
+        "follow mixing instructions carefully",
+        "use clean water",
+        "discard after 24 hours",
+        "not a cure for underlying condition"
+      ],
+      "when_to_see_doctor": [
+        "severe dehydration signs",
+        "unable to keep fluids down",
+        "decreased urination",
+        "dizziness",
+        "confusion"
+      ]
+    }
+  ],
+  "symptoms": [
+    "fever",
+    "cough",
+    "headache",
+    "sore throat",
+    "chest pain",
+    "shortness of breath",
+    "dizziness",
+    "nausea",
+    "vomiting",
+    "fatigue",
+    "runny nose",
+    "sneezing",
+    "body aches",
+    "chills",
+    "stomach pain",
+    "diarrhea",
+    "constipation",
+    "bloating",
+    "heartburn",
+    "muscle pain",
+    "joint pain",
+    "back pain",
+    "rash",
+    "itching",
+    "swelling"
+  ],
+  "emergency_keywords": [
+    "chest pain",
+    "severe bleeding",
+    "difficulty breathing",
+    "shortness of breath",
+    "loss of consciousness",
+    "stroke",
+    "seizure",
+    "severe head injury",
+    "severe allergic reaction",
+    "choking",
+    "severe burns",
+    "poisoning",
+    "heart attack",
+    "can't breathe",
+    "unconscious"
+  ],
+  "wellness_tips": [
+    "Drink enough water throughout the day (8-10 glasses).",
+    "Aim for 7-9 hours of quality sleep each night.",
+    "Prefer whole foods and limit excessive sugar and salt.",
+    "Do regular physical activity suited to your body (30 minutes daily).",
+    "Manage stress through meditation, yoga, or hobbies.",
+    "Maintain good hygiene - wash hands frequently.",
+    "Get regular health check-ups and screenings.",
+    "Avoid smoking and limit alcohol consumption.",
+    "If symptoms persist or worsen, consult a doctor."
+  ]
+}
